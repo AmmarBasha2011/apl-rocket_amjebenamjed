@@ -1,20 +1,20 @@
 {
-  "name": "rocket_amjebenamjed",
-  "package": "rocket_amjebenamjed",
-  "version": "1.0.0",
-  "title": "مكتبة rocket_amjebenamjed — مكتبة rocket للغة APL للغة APL",
-  "description": "مكتبة rocket للغة APL. كلمات عربية للغة APL تلف حزمة rocket.",
-  "entry": "rocket_amjebenamjed_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "rocket_amjebenamjed"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "rocket_amjebenamjed"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-rocket_amjebenamjed"
+ "name": "rocket_amjebenamjed",
+ "package": "rocket_amjebenamjed",
+ "version": "1.0.0",
+ "title": "مكتبة rocket_amjebenamjed للغة APL",
+ "description": "مكتبة rocket للغة APL. كلمات عربية للغة APL تلف حزمة rocket.",
+ "entry": "rocket_amjebenamjed_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "rocket_amjebenamjed"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "rocket_amjebenamjed"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-rocket_amjebenamjed"
 }
